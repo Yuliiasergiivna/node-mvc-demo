@@ -13,5 +13,13 @@
   "type": "commonjs",
   "dependencies": {
     "nodemon": "^3.1.14"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Caven15/demoStructureMvc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Caven15/demoStructureMvc/issues"
+  },
+  "homepage": "https://github.com/Caven15/demoStructureMvc#readme"
 }
